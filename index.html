@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover England | History & Culture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #c8102e; 
+            --royal-blue: #00247d;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --glass: rgba(255, 255, 255, 0.95);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background: #f0f2f5;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: var(--glass);
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&q=80&w=1500');
+            background-size: cover;
+            background-position: center;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 25px;
+            border-left: 5px solid var(--primary);
+            padding-left: 20px;
+        }
+
+        /* Timeline Styling */
+        .timeline {
+            border-left: 2px solid #ddd;
+            margin-left: 20px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -41px;
+            top: 5px;
+            width: 20px;
+            height: 20px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .timeline-date { font-weight: 800; color: var(--royal-blue); }
+
+        /* Grid for Icons */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            background: var(--dark);
+            color: #888;
+        }
+
+        @media (max-width: 600px) {
+            section { padding: 25px; }
+            nav { gap: 15px; font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#history">History</a>
+        <a href="#industrial">Industry</a>
+        <a href="#culture">Culture</a>
+        <a href="#icons">Icons</a>
+    </nav>
+
+    <header>
+        <div>
+            <h1>The English Legacy</h1>
+            <p>From Roman Frontiers to the Modern Age</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="history">
+            <h2>Chronicle of Eras</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <p class="timeline-date">AD 43 - 410</p>
+                    <h3>Roman Britain</h3>
+                    <p>Romans founded "Londinium" and built a massive network of roads and the famous Hadrian's Wall.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">1485 - 1603</p>
+                    <h3>The Tudor Period</h3>
+                    <p>The reign of Henry VIII and Elizabeth I. A golden age for literature (Shakespeare) and naval power.</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-date">1952 - 2022</p>
+                    <h3>The Elizabethan Era (II)</h3>
+                    <p>The longest-reigning monarch in British history, overseeing the transition from Empire to Commonwealth.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="industrial">
+            <h2>Workshop of the World</h2>
+            <p>Beginning in the late 1700s, England transformed from an agricultural society to the world’s first industrial superpower. Key innovations like the **Steam Engine** and the **Power Loom** started in the North of England (Manchester and Birmingham), changing human life forever.</p>
+        </section>
+
+        <section id="icons">
+            <h2>Cultural Pillars</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>The Language</h3>
+                    <p>English is now the global "Lingua Franca," with over 1.5 billion speakers worldwide. It evolved from a mix of Old German, French, and Latin.</p>
+                </div>
+                <div class="card">
+                    <h3>Legal System</h3>
+                    <p>The <strong>Common Law</strong> system developed in England is the basis for legal systems in the USA, Canada, Australia, and many other nations.</p>
+                </div>
+                <div class="card">
+                    <h3>Music & Art</h3>
+                    <p>From the classical works of Elgar to the global phenomenon of the "British Invasion" (The Beatles, Rolling Stones) in the 1960s.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Historical England | Education Project</p>
+    </footer>
+
+</body>
+</html>
